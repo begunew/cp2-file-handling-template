@@ -16,5 +16,4 @@ All you need to do is add a few lines of file handling code in 2 places.
 2. Choose a folder where you want to save the project.
 3. Clone the repository by running:
 
-git clone https://github.com/begunew/cp2-file-handling-template
-git clone https://github.com/YOUR_GITHUB_USERNAME/guess_game.git
+git clone https://github.com/begunew/cp2-file-handling-template.git
